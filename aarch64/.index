@@ -135,7 +135,6 @@ mame_libretro.so.zip
 armgba_libretro.so.zip
 parallel_n64_libretro.so.zip
 freej2me-plus_libretro.so.zip
-azahar_libretro.so.zip
 armn64_libretro.so.zip
 superwhizkid_libretro.so.zip
 pcsx_rearmed_libretro.so.zip
@@ -172,3 +171,4 @@ vice_xscpu64_libretro.so.zip
 vice_xvic_libretro.so.zip
 vircon32_libretro.so.zip
 wasm4_libretro.so.zip
+azahar_libretro.so.zip
