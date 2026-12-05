@@ -47,7 +47,6 @@ desmume2015_libretro.so.zip
 mesen_libretro.so.zip
 flycast_libretro.so.zip
 flycast_rumble_libretro.so.zip
-swanstation_libretro.so.zip
 ep128emu_core_libretro.so.zip
 prboom_libretro.so.zip
 km_fbneo_xtreme_amped_libretro.so.zip
@@ -173,3 +172,4 @@ vircon32_libretro.so.zip
 wasm4_libretro.so.zip
 azahar_libretro.so.zip
 mametiger_libretro.so.zip
+swanstation_libretro.so.zip
