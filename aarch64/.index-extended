@@ -48,7 +48,6 @@
 2023-10-20 188fa263 parallel_n64_libretro.so.zip
 2024-05-06 a2fc4dc9 flycast_libretro.so.zip
 2024-05-06 b18cdff3 flycast_rumble_libretro.so.zip
-2024-06-07 cffa293a swanstation_libretro.so.zip
 2024-06-24 2775b91b ep128emu_core_libretro.so.zip
 2024-06-25 ca4e1437 prboom_libretro.so.zip
 2024-07-05 60de4ab5 km_fbneo_xtreme_amped_libretro.so.zip
@@ -172,3 +171,4 @@
 2026-11-28 e622a279 vircon32_libretro.so.zip
 2026-11-28 e4ec509a wasm4_libretro.so.zip
 2026-12-04 66e24ec9 mametiger_libretro.so.zip
+2026-12-05 dcbc98cd swanstation_libretro.so.zip
